@@ -1,0 +1,16 @@
+Group sheet row: 13 (not R)
+Members: 25i-0069, 25i-0671, 25i-2206, 25i-0035
+R=69+671+2206+35=2981
+Pair index=131
+Top-20 indices=8,16
+Department A=15
+Department B=8
+Random networks=25
+Swap multiplier=10
+Seed=2981
+Raw edges=25571
+Self-loops removed=642
+Duplicate non-loop edges removed=0
+Clean edges=24929
+A nodes=55 edges=357 attempts=3570
+B nodes=19 edges=134 attempts=1340
